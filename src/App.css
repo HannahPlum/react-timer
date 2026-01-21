@@ -2,37 +2,76 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.App-main {
+  background-color: #1a1a2e;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.timer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.timer-display {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.timer-button {
+  font-size: 1.25rem;
+  font-weight: 600;
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  color: #ffffff;
+}
+
+.timer-button:hover {
+  transform: scale(1.05);
+}
+
+.timer-button:focus {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.timer-button-start {
+  background-color: #2e7d32;
+}
+
+.timer-button-start:hover {
+  background-color: #1b5e20;
+}
+
+.timer-button-stop {
+  background-color: #c62828;
+}
+
+.timer-button-stop:hover {
+  background-color: #b71c1c;
+}
+
+.timer-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.timer-button-reset {
+  background-color: #616161;
+}
+
+.timer-button-reset:hover {
+  background-color: #424242;
 }
