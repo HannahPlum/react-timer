@@ -1,0 +1,5 @@
+Prompt 1: Using the basic react app I've just started, create a simple timer    component with a timer that starts once the button is pressed, and stops when the same button is pressed again. Align the component to the center of the page please, and ensure text has contrast levels that align with wcag standards at the AA level
+
+Prompt 2: Additionally, I would like for the user to have the ability to reset the timer with a separate button
+
+Prompt 3: The reset button is a little difficult to see against the background, replace the grey color with one that is a lighter shade, but still maintain WCAG standards
